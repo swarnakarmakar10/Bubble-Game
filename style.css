@@ -1,0 +1,29 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #eaf6ff;
+}
+
+header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+#game {
+    position: relative;
+    height: 65vh;
+    margin: 10px auto;
+    width: 90%;
+    background: #ffffff;
+    border: 2px solid #4a90d9;
+    overflow: hidden;
+}
+
+.bubble {
+    position: absolute;
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, #ffffff, #5bb8ff);
+    cursor: pointer;
+}
